@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" fill="none" role="img" aria-label="The stack I work across: frontend, backend, data and development tools">
+  <defs>
+    <style>
+      .sans { font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Geist Mono', 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace; letter-spacing: 1px; }
+      .tool { font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 15px; }
+    </style>
+  </defs>
+
+  <!-- Same layout as the portfolio's "The stack I work across" grid. -->
+  <rect width="1000" height="360" rx="14" fill="#E8E3D9"/>
+  <rect x="24" y="24" width="952" height="312" fill="#D9D3C7"/>
+
+  <!-- L1 -->
+  <rect x="25" y="25" width="236" height="310" fill="#F4F1EA"/>
+  <text class="mono" x="47" y="56" font-size="11" fill="#A4532F">L1</text>
+  <text class="sans" x="47" y="86" font-size="21" font-weight="600" letter-spacing="-0.4" fill="#242522">Frontend</text>
+  <text class="sans" x="47" y="110" font-size="21" font-weight="600" letter-spacing="-0.4" fill="#242522">Engineering</text>
+  <g class="tool" fill="#4A4945">
+    <text x="47" y="176">React</text><text x="47" y="201">Next.js</text><text x="47" y="226">JavaScript</text>
+    <text x="47" y="251">Tailwind CSS</text><text x="47" y="276">shadcn/ui</text><text x="47" y="301">Mantine UI</text>
+  </g>
+
+  <!-- L2 -->
+  <rect x="263" y="25" width="236" height="310" fill="#F4F1EA"/>
+  <text class="mono" x="285" y="56" font-size="11" fill="#6B6A63">L2</text>
+  <text class="sans" x="285" y="86" font-size="21" font-weight="600" letter-spacing="-0.4" fill="#242522">Backend</text>
+  <text class="sans" x="285" y="110" font-size="21" font-weight="600" letter-spacing="-0.4" fill="#242522">Engineering</text>
+  <g class="tool" fill="#4A4945">
+    <text x="285" y="176">NestJS</text><text x="285" y="201">Laravel · PHP</text><text x="285" y="226">Django · Python</text>
+    <text x="285" y="251">REST API</text><text x="285" y="276">WordPress</text>
+  </g>
+
+  <!-- L3 -->
+  <rect x="501" y="25" width="236" height="310" fill="#F4F1EA"/>
+  <text class="mono" x="523" y="56" font-size="11" fill="#6B6A63">L3</text>
+  <text class="sans" x="523" y="86" font-size="21" font-weight="600" letter-spacing="-0.4" fill="#242522">Database</text>
+  <text class="sans" x="523" y="110" font-size="21" font-weight="600" letter-spacing="-0.4" fill="#242522">Architecture</text>
+  <g class="tool" fill="#4A4945">
+    <text x="523" y="176">PostgreSQL</text><text x="523" y="201">MySQL</text><text x="523" y="226">Supabase</text>
+    <text x="523" y="251">Firebase</text><text x="523" y="276">TypeORM</text>
+  </g>
+
+  <!-- L4: the dark card, as on the site -->
+  <rect x="739" y="25" width="236" height="310" fill="#242522"/>
+  <text class="mono" x="761" y="56" font-size="11" fill="#E39572">L4</text>
+  <text class="sans" x="761" y="86" font-size="21" font-weight="600" letter-spacing="-0.4" fill="#F4F1EA">Development</text>
+  <text class="sans" x="761" y="110" font-size="21" font-weight="600" letter-spacing="-0.4" fill="#F4F1EA">Tools</text>
+  <g class="tool" fill="#C9C4B8">
+    <text x="761" y="176">Git &amp; GitHub</text><text x="761" y="201">Docker</text><text x="761" y="226">Cloudflare</text>
+    <text x="761" y="251">Postman</text><text x="761" y="276">Figma</text>
+  </g>
+  <circle cx="951" cy="51" r="4" fill="#C46B45">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+</svg>
