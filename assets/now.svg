@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" fill="none" role="img" aria-label="Right now: building production React apps end-to-end, designing REST APIs with Node and Django, sharpening TypeScript and system design. Open to: frontend and full-stack collaborations, freelance and contract work, open-source contributions.">
+  <defs>
+    <style>
+      .sans { font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Geist Mono', 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace; letter-spacing: 1.4px; }
+      .item { font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 17px; fill: #4A4945; }
+    </style>
+  </defs>
+  <rect width="1000" height="330" rx="14" fill="#E8E3D9"/>
+  <text class="mono" x="44" y="52" font-size="12" fill="#6B6A63">03 — WHAT I'M DOING</text>
+
+  <!-- Right now -->
+  <rect x="44" y="76" width="446" height="190" rx="8" fill="#F4F1EA"/>
+  <text class="sans" x="70" y="118" font-size="26" font-weight="700" letter-spacing="-0.8" fill="#242522">Right now</text>
+  <g>
+    <text class="item" x="70" y="166"><tspan fill="#C46B45">—</tspan>  Building production React apps end-to-end</text>
+    <text class="item" x="70" y="200"><tspan fill="#C46B45">—</tspan>  Designing REST APIs with Node &amp; Django</text>
+    <text class="item" x="70" y="234"><tspan fill="#C46B45">—</tspan>  Sharpening TypeScript and system design</text>
+  </g>
+
+  <!-- Open to: the dark card -->
+  <rect x="510" y="76" width="446" height="190" rx="8" fill="#242522"/>
+  <text class="sans" x="536" y="118" font-size="26" font-weight="700" letter-spacing="-0.8" fill="#F4F1EA">Open to</text>
+  <circle cx="930" cy="108" r="4" fill="#C46B45">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <text class="item" x="536" y="166" style="fill:#C9C4B8"><tspan fill="#E39572">—</tspan>  Frontend / full-stack collaborations</text>
+    <text class="item" x="536" y="200" style="fill:#C9C4B8"><tspan fill="#E39572">—</tspan>  Freelance &amp; contract work</text>
+    <text class="item" x="536" y="234" style="fill:#C9C4B8"><tspan fill="#E39572">—</tspan>  Open-source contributions</text>
+  </g>
+
+  <text class="sans" x="44" y="302" font-size="16" font-style="italic" fill="#6B6A63">“Make it work, make it right, make it fast — then make it beautiful.”</text>
+</svg>

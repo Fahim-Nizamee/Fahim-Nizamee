@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" fill="none" role="img" aria-label="On GitHub — commit by commit">
+  <defs>
+    <style>
+      .sans { font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Geist Mono', 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace; letter-spacing: 1.4px; }
+    </style>
+  </defs>
+  <rect width="1000" height="150" rx="14" fill="#F4F1EA"/>
+  <text class="mono" x="44" y="52" font-size="12" fill="#6B6A63">06 — ON GITHUB</text>
+  <text class="sans" x="44" y="112" font-size="48" font-weight="800" letter-spacing="-2.2" fill="#242522">Commit by commit<tspan fill="#C46B45">.</tspan></text>
+  
+  <text class="mono" x="956" y="112" font-size="12" fill="#A4532F" text-anchor="end">@FAHIM-NIZAMEE ↗</text>
+</svg>

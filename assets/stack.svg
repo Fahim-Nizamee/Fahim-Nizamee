@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" fill="none" role="img" aria-label="The stack I work across: frontend, backend, data and development tools">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" fill="none" role="img" aria-label="The stack I work across: frontend, backend, data and development tools">
   <defs>
     <style>
       .sans { font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
@@ -8,7 +8,11 @@
   </defs>
 
   <!-- Same layout as the portfolio's "The stack I work across" grid. -->
-  <rect width="1000" height="360" rx="14" fill="#E8E3D9"/>
+  <rect width="1000" height="490" rx="14" fill="#E8E3D9"/>
+  <text class="mono" x="44" y="52" font-size="12" fill="#6B6A63" style="letter-spacing:1.4px">05 — MY TECHNICAL CAPABILITIES</text>
+  <text class="sans" x="44" y="106" font-size="48" font-weight="800" letter-spacing="-2.2" fill="#242522">The stack I work across<tspan fill="#C46B45">.</tspan></text>
+
+  <g transform="translate(0 130)">
   <rect x="24" y="24" width="952" height="312" fill="#D9D3C7"/>
 
   <!-- L1 -->
@@ -53,4 +57,5 @@
   <circle cx="951" cy="51" r="4" fill="#C46B45">
     <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
   </circle>
+  </g>
 </svg>

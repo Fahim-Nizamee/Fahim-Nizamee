@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" fill="none" role="img" aria-label="Experience: Software Engineer III at Orbit570 (2026 to now), Jr. Software Engineer at GrowthlyIT (2025 to 2026), Intern then Jr. Software Engineer at Code Owls (2024), Web Developer at A3 Styles (2023).">
+  <defs>
+    <style>
+      .sans { font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Geist Mono', 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace; letter-spacing: 1.2px; }
+      .role { font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 24px; font-weight: 600; letter-spacing: -0.6px; }
+      .org { font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 16px; fill: #6B6A63; }
+    </style>
+  </defs>
+  <rect width="1000" height="440" rx="14" fill="#F4F1EA"/>
+  <text class="mono" x="44" y="52" font-size="12" fill="#6B6A63">04 — MY PROFESSIONAL JOURNEY</text>
+  <text class="sans" x="44" y="104" font-size="44" font-weight="800" letter-spacing="-2" fill="#242522">Where I've been building<tspan fill="#C46B45">.</tspan></text>
+
+  <!-- The ledger, as on the homepage: year · role · company. -->
+  <rect x="44" y="134" width="912" height="1.5" fill="#242522"/>
+
+  <text class="mono" x="44" y="186" font-size="13" fill="#A4532F">2026 — NOW</text>
+  <text class="role" x="230" y="188" fill="#242522">Software Engineer III</text>
+  <text class="org" x="956" y="187" text-anchor="end">Orbit570 · Remote</text>
+  <rect x="44" y="214" width="912" height="1" fill="#242522" opacity="0.12"/>
+
+  <text class="mono" x="44" y="258" font-size="13" fill="#6B6A63">2025 — 2026</text>
+  <text class="role" x="230" y="260" fill="#8A877E">Jr. Software Engineer</text>
+  <text class="org" x="956" y="259" text-anchor="end">GrowthlyIT · Chittagong</text>
+  <rect x="44" y="286" width="912" height="1" fill="#242522" opacity="0.12"/>
+
+  <text class="mono" x="44" y="330" font-size="13" fill="#6B6A63">2024</text>
+  <text class="role" x="230" y="332" fill="#8A877E">Intern → Jr. Software Engineer</text>
+  <text class="org" x="956" y="331" text-anchor="end">Code Owls · Chittagong</text>
+  <rect x="44" y="358" width="912" height="1" fill="#242522" opacity="0.12"/>
+
+  <text class="mono" x="44" y="402" font-size="13" fill="#6B6A63">2023</text>
+  <text class="role" x="230" y="404" fill="#8A877E">Web Developer</text>
+  <text class="org" x="956" y="403" text-anchor="end">A3 Styles · Chattogram</text>
+</svg>

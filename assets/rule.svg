@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="16" viewBox="0 0 1000 16" fill="none" role="presentation">
-  <!-- Section rule: a warm hairline with a terracotta lead, visible on light and dark. -->
-  <rect x="0" y="7.5" width="1000" height="1" fill="#8A8478" opacity="0.55"/>
-  <rect x="0" y="6.5" width="96" height="3" fill="#C46B45">
-    <animate attributeName="width" values="96;132;96" dur="6s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="984" y="5" width="6" height="6" fill="#C46B45"/>
-</svg>

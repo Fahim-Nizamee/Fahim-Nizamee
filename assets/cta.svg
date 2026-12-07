@@ -8,9 +8,8 @@
 
   <!-- Same voice as the portfolio's closing section. -->
   <rect width="1000" height="240" rx="14" fill="#E8E3D9"/>
-  <text class="mono" x="44" y="54" font-size="12" fill="#6B6A63">05 — LET'S CONNECT</text>
-  <text class="sans" x="40" y="160" font-size="104" font-weight="800" letter-spacing="-5" fill="#242522">Let's talk</text>
-  <rect x="534" y="138" width="22" height="22" fill="#C46B45"/>
+  <text class="mono" x="44" y="54" font-size="12" fill="#6B6A63">07 — LET'S CONNECT</text>
+  <text class="sans" x="40" y="160" font-size="104" font-weight="800" letter-spacing="-5" fill="#242522">Let's talk<tspan fill="#C46B45">.</tspan></text>
 
   <!-- Button: charcoal pill, the arrow nudges forward. -->
   <rect x="660" y="96" width="296" height="60" rx="30" fill="#242522"/>

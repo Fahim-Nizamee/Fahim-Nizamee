@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" fill="none" role="img" aria-label="I'm a software engineer who cares about the whole product — the architecture underneath, the code that holds it together, and the experience people have on the surface.">
+  <defs>
+    <style>
+      .sans { font-family: 'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Geist Mono', 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace; letter-spacing: 1.4px; }
+    </style>
+  </defs>
+  <rect width="1000" height="360" rx="14" fill="#F4F1EA"/>
+  <text class="mono" x="44" y="52" font-size="12" fill="#A4532F">02 — WHO IS FAHIM NIZAMEE?</text>
+
+  <!-- The homepage statement: lead in charcoal, the rest muted. -->
+  <g class="sans" font-size="34" font-weight="600" letter-spacing="-1.2">
+    <text x="44" y="112" fill="#242522">I'm a software engineer who cares about</text>
+    <text x="44" y="156" fill="#242522">the whole product — <tspan fill="#8A877E">the architecture</tspan></text>
+    <text x="44" y="200" fill="#8A877E">underneath, the code that holds it together,</text>
+    <text x="44" y="244" fill="#8A877E">and the experience people have on the surface.</text>
+  </g>
+
+  <!-- Facts -->
+  <rect x="44" y="276" width="912" height="1" fill="#242522" opacity="0.14"/>
+  <text class="mono" x="44" y="316" font-size="11" fill="#6B6A63">NOW</text>
+  <text class="sans" x="92" y="317" font-size="15" fill="#242522">Software Engineer III at Orbit570</text>
+  <text class="mono" x="400" y="316" font-size="11" fill="#6B6A63">BASED</text>
+  <text class="sans" x="460" y="317" font-size="15" fill="#242522">Chittagong, Bangladesh</text>
+  <text class="mono" x="700" y="316" font-size="11" fill="#6B6A63">BUILDING</text>
+  <text class="sans" x="784" y="317" font-size="15" fill="#242522">Since 2023</text>
+</svg>
